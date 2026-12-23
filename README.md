@@ -264,6 +264,15 @@ que permite ingresar derivaciones ficticias y visualizar:
 El simulador requiere un entorno de ejecución activo
 en Google Colab o Jupyter.
 
+### Interfaz del simulador
+
+![Simulador interactivo](figuras/simulador.png)
+
+### Resultado y trazabilidad de la clasificación
+
+![Resultados del simulador](figuras/resultados.png)
+
+
 ## 8. Archivos de resultados
 
 | Archivo | Contenido |
