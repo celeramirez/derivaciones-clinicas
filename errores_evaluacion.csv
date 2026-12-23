@@ -1,0 +1,22 @@
+derivacion_id,especialidad,especialidad_final,urgencia,urgencia_final,explicacion_final
+DER-018,Otra,Otra,Regular,Revisión humana,Evidencia insuficiente. Evidencia: Evaluación de rinitis alérgica estacional; derivar a inmunología.
+DER-024,Traumatología,Traumatología,Preferente,Revisión humana,Evidencia insuficiente. Evidencia: Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere
+DER-036,Otra,Gastroenterología,Preferente,Revisión humana,Evidencia insuficiente. Evidencia: Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.
+DER-038,Otra,Otra,Preferente,Revisión humana,Evidencia insuficiente. Evidencia: Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.
+DER-040,Cardiología,Gastroenterología,Urgente,Urgente,"Alarma detectada por baseline. Evidencia: Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas."
+DER-046,Cardiología,Cardiología,Preferente,Revisión humana,"Evidencia insuficiente. Evidencia: Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado."
+DER-047,Dermatología,Dermatología,Regular,Revisión humana,Evidencia insuficiente. Evidencia: Acné leve; quiere evaluar tratamiento.
+DER-057,Cardiología,Gastroenterología,Regular,Regular,Coincidencia entre clasificadores. Evidencia: Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.
+DER-058,Gastroenterología,Otra,Regular,Revisión humana,"Evidencia insuficiente. Evidencia: Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso."
+DER-074,Traumatología,Traumatología,Regular,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas."
+DER-081,Traumatología,Traumatología,Regular,Revisión humana,"Evidencia insuficiente. Evidencia: Molestia leve de codo por trabajo con computador, mejora con reposo."
+DER-085,Salud mental,Salud mental,Preferente,Revisión humana,Evidencia insuficiente. Evidencia: Crisis de angustia cada semana con temor a salir de casa.
+DER-087,Gastroenterología,Gastroenterología,Preferente,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado."
+DER-089,Traumatología,Traumatología,Urgente,Revisión humana,Evidencia insuficiente. Evidencia: Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.
+DER-096,Traumatología,Traumatología,Preferente,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza."
+DER-100,Cardiología,Cardiología,Preferente,Urgente,"Alarma detectada por baseline. Evidencia: Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles."
+DER-106,Cardiología,Otra,Regular,Regular,"Coincidencia entre clasificadores. Evidencia: Solicita certificado de aptitud para actividad física, sin síntomas."
+DER-109,Dermatología,Dermatología,Preferente,Revisión humana,"Evidencia insuficiente. Evidencia: Lunar que cambió de color y de bordes en los últimos meses, sin sangrado."
+DER-114,Otra,Otra,Regular,Revisión humana,Evidencia insuficiente. Evidencia: Consulta por miopía y control de la vista; derivar a oftalmología.
+DER-119,Traumatología,Traumatología,Regular,Revisión humana,"Evidencia insuficiente. Evidencia: Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora."
+DER-120,Cardiología,Otra,Preferente,Revisión humana,"Evidencia insuficiente. Evidencia: Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles."

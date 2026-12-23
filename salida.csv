@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,Coincidencia entre clasificadores. Evidencia: Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.,media
+DER-002,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Evaluación de rinitis alérgica estacional; derivar a inmunología.,baja
+DER-003,Otra,Regular,"Coincidencia entre clasificadores. Evidencia: Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.",media
+DER-004,Traumatología,Regular,"Coincidencia entre clasificadores. Evidencia: Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad.",media
+DER-005,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.,baja
+DER-006,Gastroenterología,Urgente,Alarma detectada por baseline. Evidencia: Vómitos con sangre y dolor abdominal intenso desde anoche.,media
+DER-007,Gastroenterología,Preferente,Prioridad respaldada por reglas. Evidencia: Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.,media
+DER-008,Cardiología,Regular,"Control estable respaldado por IA. Evidencia: Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.",media
+DER-009,Dermatología,Regular,"Coincidencia entre clasificadores. Evidencia: Verrugas en las manos, sin dolor ni sangrado.",media
+DER-010,Otra,Urgente,Alarma complementaria detectada. Evidencia: quitarse la vida con un plan,baja
+DER-011,Cardiología,Regular,Coincidencia entre clasificadores. Evidencia: Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.,baja
+DER-012,Salud mental,Regular,"Control estable respaldado por IA. Evidencia: Control de depresión estable con tratamiento, sin cambios recientes.",media
+DER-013,Otra,Regular,"Coincidencia entre clasificadores. Evidencia: Solicita certificado de aptitud para actividad física, sin síntomas.",media
+DER-014,Dermatología,Regular,"Coincidencia entre clasificadores. Evidencia: Verrugas en las manos, sin dolor ni sangrado.",media
+DER-015,Traumatología,Urgente,"Alarma detectada por baseline. Evidencia: Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.",media
+DER-016,Traumatología,Preferente,Criterio preferente complementario. Evidencia: Dolor de hombro persistente,baja
+DER-017,Salud mental,Regular,"Control estable respaldado por IA. Evidencia: Control de depresión estable con tratamiento, sin cambios recientes.",media
+DER-018,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Evaluación de rinitis alérgica estacional; derivar a inmunología.,baja
+DER-019,Dermatología,Regular,"Control estable respaldado por IA. Evidencia: Control de dermatitis atópica estable con crema, sin brotes recientes.",media
+DER-020,Gastroenterología,Revisión humana,Evidencia insuficiente. Evidencia: Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.,baja
+DER-021,Salud mental,Regular,"Control estable respaldado por IA. Evidencia: Control de depresión estable con tratamiento, sin cambios recientes.",media
+DER-022,Dermatología,Revisión humana,Evidencia insuficiente. Evidencia: Acné leve; quiere evaluar tratamiento.,baja
+DER-023,Dermatología,Urgente,Alarma complementaria detectada. Evidencia: ampollas en la boca,baja
+DER-024,Traumatología,Revisión humana,Evidencia insuficiente. Evidencia: Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere,baja
+DER-025,Gastroenterología,Regular,"Control estable respaldado por IA. Evidencia: Control de colon irritable estable, sin sangrado.",media
+DER-026,Cardiología,Urgente,Alarma complementaria detectada. Evidencia: Desmayo súbito esta mañana con palpitaciones,media
+DER-027,Gastroenterología,Urgente,Alarma complementaria detectada. Evidencia: Deposiciones negras,baja
+DER-028,Salud mental,Regular,"Coincidencia entre clasificadores. Evidencia: Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.",media
+DER-029,Gastroenterología,Regular,"Control estable respaldado por IA. Evidencia: Control de colon irritable estable, sin sangrado.",media
+DER-030,Salud mental,Preferente,"Prioridad respaldada por reglas. Evidencia: Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar.",media
+DER-031,Salud mental,Revisión humana,Evidencia insuficiente. Evidencia: Crisis de angustia cada semana con temor a salir de casa.,baja
+DER-032,Salud mental,Regular,"Coincidencia entre clasificadores. Evidencia: Estrés laboral leve; consulta por técnicas de manejo, sin ideas de hacerse daño.",baja
+DER-033,Dermatología,Regular,"Control estable respaldado por IA. Evidencia: Control de dermatitis atópica estable con crema, sin brotes recientes.",media
+DER-034,Gastroenterología,Urgente,Alarma detectada por baseline. Evidencia: Vómitos con sangre y dolor abdominal intenso desde anoche.,media
+DER-035,Traumatología,Urgente,"Alarma detectada por baseline. Evidencia: Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.",media
+DER-036,Gastroenterología,Revisión humana,Evidencia insuficiente. Evidencia: Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.,baja
+DER-037,Traumatología,Revisión humana,Evidencia insuficiente. Evidencia: Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere,baja
+DER-038,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.,baja
+DER-039,Gastroenterología,Urgente,Alarma complementaria detectada. Evidencia: Deposiciones negras,baja
+DER-040,Gastroenterología,Urgente,"Alarma detectada por baseline. Evidencia: Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.",media
+DER-041,Traumatología,Regular,"Coincidencia entre clasificadores. Evidencia: Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad.",alta
+DER-042,Dermatología,Preferente,Prioridad respaldada por reglas. Evidencia: Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.,media
+DER-043,Cardiología,Urgente,Alarma complementaria detectada. Evidencia: Desmayo súbito esta mañana con palpitaciones,media
+DER-044,Gastroenterología,Regular,"Coincidencia entre clasificadores. Evidencia: Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.",media
+DER-045,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Consulta por miopía y control de la vista; derivar a oftalmología.,baja
+DER-046,Cardiología,Revisión humana,"Evidencia insuficiente. Evidencia: Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.",baja
+DER-047,Dermatología,Revisión humana,Evidencia insuficiente. Evidencia: Acné leve; quiere evaluar tratamiento.,baja
+DER-048,Cardiología,Urgente,"Alarma detectada por baseline. Evidencia: Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con extrasístoles.",media
+DER-049,Traumatología,Preferente,"Predicción semántica aceptada. Evidencia: Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza.",media
+DER-050,Salud mental,Urgente,Alarma complementaria detectada. Evidencia: quitarse la vida con un plan,baja
+DER-051,Gastroenterología,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor abdominal recurrente y baja de peso de 4 kg en tres meses, sin sangrado.",baja
+DER-052,Otra,Regular,"Control estable respaldado por IA. Evidencia: Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.",media
+DER-053,Gastroenterología,Preferente,Prioridad respaldada por reglas. Evidencia: Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.,media
+DER-054,Gastroenterología,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado.",baja
+DER-055,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor lumbar con irradiación a la pierna hace seis semanas, sin pérdida de fuerza.",baja
+DER-056,Gastroenterología,Revisión humana,Evidencia insuficiente. Evidencia: Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología.,baja
+DER-057,Gastroenterología,Regular,Coincidencia entre clasificadores. Evidencia: Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar.,media
+DER-058,Otra,Revisión humana,"Evidencia insuficiente. Evidencia: Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.",baja
+DER-059,Cardiología,Regular,"Control estable respaldado por IA. Evidencia: Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.",media
+DER-060,Dermatología,Urgente,Alarma complementaria detectada. Evidencia: ampollas en la boca,baja
+DER-061,Dermatología,Revisión humana,"Evidencia insuficiente. Evidencia: Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.",baja
+DER-062,Otra,Revisión humana,"Evidencia insuficiente. Evidencia: Molestia leve de codo por trabajo con computador, mejora con reposo.",baja
+DER-063,Otra,Regular,"Control estable respaldado por IA. Evidencia: Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones.",media
+DER-064,Otra,Regular,"Coincidencia entre clasificadores. Evidencia: Solicita certificado de aptitud para actividad física, sin síntomas.",media
+DER-065,Traumatología,Preferente,Criterio preferente complementario. Evidencia: Dolor de hombro persistente,baja
+DER-066,Salud mental,Revisión humana,Evidencia insuficiente. Evidencia: Crisis de angustia cada semana con temor a salir de casa.,baja
+DER-067,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.",baja
+DER-068,Gastroenterología,Urgente,Alarma complementaria detectada. Evidencia: Deposiciones negras,baja
+DER-069,Traumatología,Urgente,"Alarma detectada por baseline. Evidencia: Fractura expuesta de tibia tras una caída, con sangrado y deformidad visible.",media
+DER-070,Gastroenterología,Urgente,"Alarma detectada por baseline. Evidencia: Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.",media
+DER-071,Salud mental,Preferente,"Prioridad respaldada por reglas. Evidencia: Ánimo bajo y poco sueño desde hace tres meses, sin ideas de hacerse daño, con dificultad para trabajar.",media
+DER-072,Dermatología,Regular,"Control estable respaldado por IA. Evidencia: Control de dermatitis atópica estable con crema, sin brotes recientes.",media
+DER-073,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Evaluación de rinitis alérgica estacional; derivar a inmunología.,baja
+DER-074,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.",baja
+DER-075,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.",baja
+DER-076,Traumatología,Revisión humana,Evidencia insuficiente. Evidencia: Dolor de rodilla izquierda con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere,baja
+DER-077,Gastroenterología,Urgente,"Alarma detectada por baseline. Evidencia: Paciente con dolor torácico opresivo en reposo desde hace 2 horas, con sudoración y náuseas.",media
+DER-078,Cardiología,Revisión humana,"Evidencia insuficiente. Evidencia: Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.",baja
+DER-079,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Mareos con zumbido en el oído izquierdo y pérdida progresiva de la audición; derivar a otorrinolaringología.,baja
+DER-080,Gastroenterología,Regular,"Coincidencia entre clasificadores. Evidencia: Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.",media
+DER-081,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Molestia leve de codo por trabajo con computador, mejora con reposo.",baja
+DER-082,Cardiología,Urgente,Alarma complementaria detectada. Evidencia: Desmayo súbito esta mañana con palpitaciones,media
+DER-083,Traumatología,Regular,"Coincidencia entre clasificadores. Evidencia: Control posoperatorio de rodilla a los ocho meses, sin dolor y con buena movilidad.",media
+DER-084,Traumatología,Revisión humana,Evidencia insuficiente. Evidencia: Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.,baja
+DER-085,Salud mental,Revisión humana,Evidencia insuficiente. Evidencia: Crisis de angustia cada semana con temor a salir de casa.,baja
+DER-086,Gastroenterología,Urgente,Alarma detectada por baseline. Evidencia: Vómitos con sangre y dolor abdominal intenso desde anoche.,media
+DER-087,Gastroenterología,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado.",baja
+DER-088,Dermatología,Preferente,Prioridad respaldada por reglas. Evidencia: Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.,media
+DER-089,Traumatología,Revisión humana,Evidencia insuficiente. Evidencia: Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.,baja
+DER-090,Dermatología,Revisión humana,"Evidencia insuficiente. Evidencia: Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.",baja
+DER-091,Cardiología,Revisión humana,"Evidencia insuficiente. Evidencia: Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado.",baja
+DER-092,Cardiología,Revisión humana,"Evidencia insuficiente. Evidencia: Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.",baja
+DER-093,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.",baja
+DER-094,Dermatología,Regular,"Coincidencia entre clasificadores. Evidencia: Verrugas en las manos, sin dolor ni sangrado.",media
+DER-095,Otra,Urgente,Alarma complementaria detectada. Evidencia: quitarse la vida con un plan,baja
+DER-096,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza.",baja
+DER-097,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Molestia leve de codo por trabajo con computador, mejora con reposo.",baja
+DER-098,Traumatología,Revisión humana,Evidencia insuficiente. Evidencia: Dolor lumbar con pérdida de fuerza en ambas piernas y dificultad para controlar la orina desde ayer.,baja
+DER-099,Gastroenterología,Revisión humana,"Evidencia insuficiente. Evidencia: Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.",baja
+DER-100,Cardiología,Urgente,"Alarma detectada por baseline. Evidencia: Control por palpitaciones frecuentes desde hace tres semanas, sin desmayos; electrocardiograma con extrasístoles.",media
+DER-101,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas.",baja
+DER-102,Otra,Regular,"Control estable respaldado por IA. Evidencia: Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.",media
+DER-103,Salud mental,Preferente,"Prioridad respaldada por reglas. Evidencia: Ánimo bajo y poco sueño desde hace dos meses, sin ideas de hacerse daño, con dificultad para trabajar.",media
+DER-104,Dermatología,Preferente,Prioridad respaldada por reglas. Evidencia: Psoriasis extensa que no responde al tratamiento tópico y afecta las manos y el trabajo.,media
+DER-105,Cardiología,Revisión humana,"Evidencia insuficiente. Evidencia: Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.",baja
+DER-106,Otra,Regular,"Coincidencia entre clasificadores. Evidencia: Solicita certificado de aptitud para actividad física, sin síntomas.",media
+DER-107,Traumatología,Preferente,Criterio preferente complementario. Evidencia: Dolor de hombro persistente,baja
+DER-108,Dermatología,Revisión humana,Evidencia insuficiente. Evidencia: Acné leve; quiere evaluar tratamiento.,baja
+DER-109,Dermatología,Revisión humana,"Evidencia insuficiente. Evidencia: Lunar que cambió de color y de bordes en los últimos meses, sin sangrado.",baja
+DER-110,Gastroenterología,Preferente,Prioridad respaldada por reglas. Evidencia: Dificultad progresiva para tragar alimentos sólidos desde hace seis semanas.,media
+DER-111,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Consulta por miopía y control de la vista; derivar a oftalmología.,baja
+DER-112,Otra,Regular,"Control estable respaldado por IA. Evidencia: Control anual de colesterol elevado, sin síntomas; derivar a medicina interna.",baja
+DER-113,Gastroenterología,Regular,"Coincidencia entre clasificadores. Evidencia: Solicita colonoscopía de tamizaje a los 50 años, sin síntomas.",media
+DER-114,Otra,Revisión humana,Evidencia insuficiente. Evidencia: Consulta por miopía y control de la vista; derivar a oftalmología.,baja
+DER-115,Cardiología,Urgente,"Alarma detectada por baseline. Evidencia: Control por palpitaciones frecuentes desde hace cuatro semanas, sin desmayos; electrocardiograma con extrasístoles.",media
+DER-116,Gastroenterología,Revisión humana,"Evidencia insuficiente. Evidencia: Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso.",baja
+DER-117,Gastroenterología,Regular,"Control estable respaldado por IA. Evidencia: Control de colon irritable estable, sin sangrado.",media
+DER-118,Dermatología,Urgente,Alarma complementaria detectada. Evidencia: ampollas en la boca,baja
+DER-119,Traumatología,Revisión humana,"Evidencia insuficiente. Evidencia: Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora.",baja
+DER-120,Otra,Revisión humana,"Evidencia insuficiente. Evidencia: Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles.",baja
